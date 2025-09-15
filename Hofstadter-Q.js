@@ -18,3 +18,14 @@ Test info:
 
 
 // Solution
+
+const hofstadterQ = n => {
+	const res = [1, 1];
+	while (res.length < n) {
+		const prevIndex1 = res.length - res[res.length - 1], 
+          prevIndex2 = res.length - res[res.length - 2];		
+		res.push(res[prevIndex1] + res[prevIndex2]);
+	}
+
+	return res[res.length - 1];
+}
