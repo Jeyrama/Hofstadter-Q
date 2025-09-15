@@ -29,3 +29,5 @@ const hofstadterQ = n => {
 
 	return res[res.length - 1];
 }
+
+// or
