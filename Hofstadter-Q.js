@@ -15,3 +15,6 @@ Test info:
   100 random tests ( LC: 20 )
   0 < n <= 5 000 ( Python: 1 000, LC: 500 ) 
 */
+
+
+// Solution
