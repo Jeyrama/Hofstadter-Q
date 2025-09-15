@@ -31,3 +31,16 @@ const hofstadterQ = n => {
 }
 
 // or
+
+let hofstadterQ = (function() {
+  let arr = [1,1,1];
+  let f = (n) => {
+     if(arr[n] !== undefined) return arr[n];
+     else {
+       let r = f(n - f(n-1)) + f(n - f(n-2));
+       arr[n] = r;
+       return r;
+     }
+  };
+  return f;
+}());
